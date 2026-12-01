@@ -1,9 +1,7 @@
 # Transformacion_Digital
 
-Repositorio de la evaluación del primer parcial de **Cultura Digital y Sociedad**
-(Universidad Nacional de Chimborazo, Carrera de Ciencia de Datos e Inteligencia Artificial).
 
-**Autor:** Josué Ignacio Campaña Lascano
+**Estuiante:** Josué Ignacio Campaña Lascano
 
 ## ¿Por qué es importante la Transformación Digital en la Ciencia de Datos?
 
@@ -19,18 +17,3 @@ usando la tecnología. La Ciencia de Datos es una pieza central de ese cambio, p
 - **Exige ética:** trabajar con datos personales, sobre todo de salud, implica proteger la
   privacidad y evitar sesgos, para que la tecnología sea justa y transparente.
 
-En resumen, sin datos y sin científicos de datos la transformación digital se queda en
-digitalización; con ellos se convierte en una mejora real para la sociedad.
-
-## Contenido
-
-| Archivo | Descripción |
-|---|---|
-| `promedio.py` | Función `calcular_promedio` documentada con docstrings (pregunta 6.2). |
-| `README.md` | Este documento. |
-
-## Uso
-
-```bash
-python promedio.py
-```
